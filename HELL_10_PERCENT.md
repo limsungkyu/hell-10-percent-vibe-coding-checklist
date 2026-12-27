@@ -678,3 +678,7 @@ We recommend checking in a different session from the one that wrote the code. T
 - Keep project-specific rules in a separate file, not in this document.
 
 This document is a baseline for planning, building and finishing a product. It does not replace QA, user testing, a professional security assessment, or legal and privacy review.
+
+---
+
+[The Hell 10%](https://github.com/limsungkyu/hell-10-percent-vibe-coding-checklist) © 2026 limsungkyu. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

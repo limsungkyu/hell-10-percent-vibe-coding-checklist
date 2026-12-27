@@ -88,3 +88,7 @@ Open an issue if you have run into a problem that is not covered, or if a rule i
 ## Limits
 
 This is a baseline. Passing every rule does not guarantee that nothing will go wrong. It does not replace QA, user testing, a professional security assessment, or legal and privacy review.
+
+## License
+
+© 2026 limsungkyu. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may use, adapt and share this checklist, including commercially, as long as you give credit, link to the license and say whether you made changes.
